@@ -179,3 +179,7 @@ lms/
     ├── context/AuthContext.tsx
     └── lib/  api.ts, types.ts
 ```
+## 🔗 Links
+ 
+- [Live Demo](https://youtu.be/778wLnNc8ak)
+- [Demo Video](https://loan-management-system-lac.vercel.app)
