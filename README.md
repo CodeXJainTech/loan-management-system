@@ -181,5 +181,5 @@ lms/
 ```
 ## 🔗 Links
  
-- [Live Demo](https://youtu.be/778wLnNc8ak)
-- [Demo Video](https://loan-management-system-lac.vercel.app)
+- [Live Demo](https://loan-management-system-lac.vercel.app)
+- [Demo Video](https://youtu.be/778wLnNc8ak)
